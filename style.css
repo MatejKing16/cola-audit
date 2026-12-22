@@ -1,0 +1,78 @@
+:root{--ink:#221f1c;--paper:#fbf6e9;--red:#c32e20;--line:#c9c0ae}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1100px,91%);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:17px/1.5 Arial,sans-serif}
+header,footer,.row,.progress,.pair,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0;border-bottom:3px solid}
+.brand{font-size:23px;font-weight:900;letter-spacing:-1px;line-height:1;gap:8px}
+.brand span,em,#error{color:var(--red)}
+i{display:grid;place-items:center;width:34px;height:34px;background:var(--red);color:white;border-radius:50%;font-style:normal}
+.small,.tag,footer{font:bold 12px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:1px}
+.small{text-align:right}
+.tag{color:var(--red);display:flex;align-items:center;gap:10px}
+.tag:before{content:'';width:24px;height:2px;background:currentColor}
+footer{padding:18px 0;border-top:1px solid var(--ink);font-size:11px}
+main{flex:1;display:grid;align-items:center;outline:none;padding:42px 0}
+section{width:min(100%,630px);margin:auto}
+.hero{width:96%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%}
+img{width:100%;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.065em}
+h1{font-size:clamp(100px,13vw,164px);line-height:.81;margin:26px 0}
+h2{font-size:clamp(43px,6vw,65px);line-height:1.04;margin:16px 0 24px}
+h3{margin-top:32px}
+p{margin:16px 0 24px}
+.hero p{font-size:clamp(18px,2vw,22px);max-width:415px;line-height:1.4}
+button,select,input{font:inherit;color:inherit;cursor:pointer}
+button{background:var(--red);color:white;border:none;border-radius:5px;font-weight:bold;padding:16px 24px}
+button:hover{filter:brightness(.85)}
+.secondary,.edit{background:transparent;color:inherit;border:1px solid var(--ink);padding:11px 16px}
+.link{background:none;color:inherit;padding:10px 0;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+small,.note{font-size:14px;color:#625b4e;display:block;margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+label{display:block;font-weight:bold}
+.pair b,.edit b{width:33px;text-align:center;font-size:21px;color:var(--red)}
+select,input:not([type=range]){display:block;width:100%;min-width:0;background:#fffcf6;border:1px solid #827a6b;border-radius:4px;padding:12px;margin-top:6px;cursor:pointer;font-weight:normal}
+input#name{cursor:text}
+.pair select{margin:0}
+.progress{gap:5px;margin:20px auto}
+.progress span{flex:1;text-align:center;font:bold 16px/2 monospace;border-bottom:4px solid var(--line);color:#675e53}
+.progress .active{color:var(--red);border-color:currentColor}
+.progress .done{color:var(--ink);border-color:currentColor}
+.score{margin:15px 0}
+output,article b{float:right;font-weight:bold;font-family:monospace;color:var(--red)}
+input[type=range]{display:block;width:100%;accent-color:var(--red);height:32px;margin:2px 0}
+#error{font-size:15px}
+.row{margin-top:22px}
+.edit{width:100%;border:0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 0}
+.edit span{margin-left:auto;font-size:14px}
+article{margin:22px 0}
+article small{margin-top:4px}
+.bar{margin:6px 0;height:10px;background:#e7dfcf}
+.bar div{height:100%;background:var(--red)}
+.certificate{text-align:center;border:6px double var(--ink);padding:36px 16px;margin:48px auto 24px;overflow-wrap:anywhere}
+.certificate .tag{justify-content:center}
+.certificate .tag:before{display:none}
+@media(max-width:670px){
+ body{font-size:16px;width:89%}
+ header{padding:16px 0}
+ .brand{font-size:18px;gap:4px;white-space:nowrap}
+ i{width:25px;height:25px}
+ .small{font-size:10px;letter-spacing:.3px}
+ main{padding:25px 0}
+ .hero{position:relative;width:100%;display:block}
+ .hero img{width:44%;position:absolute;right:-3%;top:32px;z-index:-1}
+ h1{font-size:19.2vw;margin:22px 0 10vw}
+ .hero p{max-width:100%}
+ .hero button{width:100%}
+ .grid{grid-template-columns:1fr;gap:7px}
+ button{padding:14px 16px}
+ .tag{font-size:11px}
+ .score{margin:10px 0}
+ .edit{font-size:15px;gap:5px}
+ footer{letter-spacing:.4px}
+}
+@media print{
+ header,footer,section>:not(.certificate){display:none}
+ body,main,section{display:block;width:100%;background:white}
+ .certificate{margin:5mm auto;padding:16mm 6mm;break-inside:avoid}
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 470">
+<defs>
+<pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.45" fill="#241f1b"/></pattern>
+<pattern id="stripe" width="15" height="15" patternTransform="rotate(32)" patternUnits="userSpaceOnUse"><rect width="15" height="15" fill="#fff5df"/><rect width="7" height="15" fill="#d63423"/></pattern>
+<g id="cube" stroke="#231f1b" stroke-width="4" fill="#fff5df" stroke-linejoin="round"><path d="M4 13 Q2 5 10 3 L52 1 L68 14 L70 60 L60 70 L15 70 L3 55Z"/><path d="M5 8L17 19H68M17 19L16 69" fill="none"/><path d="M5 8L17 19L16 67L4 53Z" fill="url(#dot)" stroke="none"/><path d="M26 40V29H42" fill="none"/></g>
+<path id="star" d="M0 -33 Q3 -3 23 0 Q3 2 0 33 Q-3 3 -23 0 Q-3 -3 0 -33Z" fill="#231f1b"/>
+</defs>
+<circle cx="212" cy="237" r="177" fill="#de3b29"/>
+<ellipse cx="227" cy="422" rx="157" ry="18" fill="url(#dot)"/>
+<g stroke="#231f1b" stroke-width="5" stroke-linejoin="round">
+<path d="M96 143L131 403C134 437 291 437 298 403L336 143Z" fill="#fff5df"/>
+<ellipse cx="216" cy="144" rx="120" ry="28" fill="#fff5df"/>
+<path d="M210 258L271 55Q272 48 280 45L370 17L376 36L290 63L229 262Z" fill="url(#stripe)"/>
+<path d="M112 200L142 393Q201 425 288 394L321 200Z" fill="#231f1b"/>
+<ellipse cx="216" cy="201" rx="104" ry="21" fill="#ad3024"/>
+<use href="#cube" transform="translate(128 145) rotate(-17)"/>
+<use href="#cube" transform="translate(242 123) rotate(23)"/>
+<use href="#cube" transform="translate(178 170) rotate(9)"/>
+<use href="#cube" transform="translate(243 204) rotate(-13) scale(.93)"/>
+<path d="M110 174L142 399M120 239L137 358M319 177L293 352" stroke="#fff5df" stroke-width="6"/>
+<path d="M145 277L155 370M284 297L274 376" stroke="#fff5df" stroke-width="3"/>
+<g fill="#fff5df" stroke-width="3"><circle cx="125" cy="89" r="10"/><circle cx="110" cy="62" r="5"/><circle cx="178" cy="111" r="7"/><circle cx="328" cy="94" r="5"/><circle cx="80" cy="303" r="9"/><circle cx="356" cy="271" r="6"/></g>
+<g stroke="#fff5df" fill="none" stroke-width="3"><circle cx="170" cy="258" r="6"/><circle cx="191" cy="279" r="4"/><circle cx="255" cy="343" r="5"/><circle cx="219" cy="366" r="4"/><circle cx="258" cy="322" r="3"/></g>
+</g>
+<use href="#star" x="62" y="188"/><use href="#star" x="362" y="316"/><use href="#star" transform="translate(191 55) scale(.64)"/>
+<path d="M177 316L200 338L244 287" stroke="#fff5df" stroke-width="14" fill="none"/>
+</svg>
